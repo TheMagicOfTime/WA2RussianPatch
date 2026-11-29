@@ -1,4 +1,4 @@
-![White Album 2 — Russian Remaster](./readme-image.png)
+<img src="./readme-image.png" alt="White Album 2 — Russian Remaster" width="200">
 
 # White Album 2 — Russian Remaster
 
