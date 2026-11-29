@@ -1,4 +1,6 @@
-<img src="./readme-image.png" alt="White Album 2 — Russian Remaster" width="200">
+<p align="center">
+  <img src="./readme-image.png" alt="White Album 2 — Russian Remaster" width="200">
+</p>
 
 # White Album 2 — Russian Remaster
 
